@@ -1,0 +1,18 @@
+/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_MAKE_PROGRAM=/Applications/CLion.app/Contents/bin/ninja/mac/aarch64/ninja -G Ninja -S /Users/maxhemeon/Desktop/CS2300/M4OEP--mhemeon -B /Users/maxhemeon/Desktop/CS2300/M4OEP--mhemeon/cmake-build-debug
+-- Using Cocoa for window creation
+-- GLM: Version 1.0.1
+-- GLM: Disable -Wc++98-compat warnings
+-- GLM: Build with C++ features auto detection
+CMake Warning (dev) at /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/share/cmake-3.30/Modules/FetchContent.cmake:1953 (message):
+  Calling FetchContent_Populate(glad) is deprecated, call
+  FetchContent_MakeAvailable(glad) instead.  Policy CMP0169 can be set to OLD
+  to allow FetchContent_Populate(glad) to be called directly for now, but the
+  ability to call it with declared details will be removed completely in a
+  future version.
+Call Stack (most recent call first):
+  CMakeLists.txt:52 (FetchContent_Populate)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Configuring done (2.4s)
+-- Generating done (0.1s)
+-- Build files have been written to: /Users/maxhemeon/Desktop/CS2300/M4OEP--mhemeon/cmake-build-debug

@@ -1,0 +1,21 @@
+# ninja log v6
+1	21	1763069223470394312	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	a71ae9b68171c032
+1533	1564	1763069225013374117	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	7682bcf1875ddc66
+1	21	1763069223470394312	/Users/maxhemeon/Desktop/CS2300/M4OEP--mhemeon/cmake-build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	a71ae9b68171c032
+1633	1653	1763069225102266650	/Users/maxhemeon/Desktop/CS2300/M4OEP--mhemeon/cmake-build-debug/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete	28d26a0572e0eb21
+21	1515	1763069224965185426	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	647ddef7225ca617
+1564	1587	1763069225036641389	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	1c6e8474ab641b0f
+21	1515	1763069224965185426	/Users/maxhemeon/Desktop/CS2300/M4OEP--mhemeon/cmake-build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	647ddef7225ca617
+1516	1533	1763069224982136971	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	60d254eab8722031
+1533	1564	1763069225013374117	/Users/maxhemeon/Desktop/CS2300/M4OEP--mhemeon/cmake-build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	7682bcf1875ddc66
+1587	1603	1763069225052245734	/Users/maxhemeon/Desktop/CS2300/M4OEP--mhemeon/cmake-build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	349011b504772cd0
+1516	1533	1763069224982136971	/Users/maxhemeon/Desktop/CS2300/M4OEP--mhemeon/cmake-build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	60d254eab8722031
+1564	1587	1763069225036641389	/Users/maxhemeon/Desktop/CS2300/M4OEP--mhemeon/cmake-build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	1c6e8474ab641b0f
+1587	1603	1763069225052245734	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	349011b504772cd0
+1603	1618	1763069225067364513	/Users/maxhemeon/Desktop/CS2300/M4OEP--mhemeon/cmake-build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	1dbf75cf4af9a9c4
+1603	1618	1763069225067364513	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	1dbf75cf4af9a9c4
+1633	1653	1763069225102266650	CMakeFiles/glfw-populate-complete	28d26a0572e0eb21
+1633	1653	1763069225102266650	/Users/maxhemeon/Desktop/CS2300/M4OEP--mhemeon/cmake-build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	28d26a0572e0eb21
+1618	1633	1763069225082249925	/Users/maxhemeon/Desktop/CS2300/M4OEP--mhemeon/cmake-build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	db27d801c72b942f
+1633	1653	1763069225102266650	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	28d26a0572e0eb21
+1618	1633	1763069225082249925	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	db27d801c72b942f
